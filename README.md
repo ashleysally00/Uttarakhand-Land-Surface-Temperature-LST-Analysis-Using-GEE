@@ -1,7 +1,6 @@
 # Uttarakhand Land Surface Temperature (LST) Analysis for Fire Prediction ML
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17247724.svg)](https://doi.org/10.5281/zenodo.17247724)
-
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24947388.svg)](https://doi.org/10.5281/zenodo.24947388)
 
  ## Uttarakhand Land Surface Temperature (LST) Analysis for Fire Prediction ML
 
